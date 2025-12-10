@@ -1,0 +1,43 @@
+# --- Python & System ---
+__pycache__/
+*.py[cod]
+venv/
+.env
+.DS_Store
+tmp.html
+
+# --- Scrapy Internals ---
+.scrapy/
+
+# --- Logs & Data Dumps ---
+# Blocks all the .json and .log files appearing in your tree
+*.json
+*.log
+logs/
+spiders/gsmarenaScraper/logging/
+
+# --- Block "Copy" & Backup Files ---
+# This blocks "latestPhoneScraper copy 10.py", "middlewares copy.py", etc.
+*copy*.py
+*RefactoredBack*.py
+
+# --- Specific Junk Folders ---
+wc_cache/
+temp_upload/
+manual_url_list/
+
+# --- Block the Nested Windows Path ---
+spiders/D:/
+
+# ==========================================
+# SPIDER FOLDER RULES (Your Request)
+# ==========================================
+
+# 1. Ignore ALL Python files inside the spiders folder
+spiders/*.py
+
+# 2. EXCEPTION: Allow the main init file
+!spiders/__init__.py
+
+# 3. EXCEPTION: Allow ONLY the specific scraper you want
+!spiders/latestPhoneScraper.py
